@@ -10,7 +10,7 @@ ARG VITE_SOCKET_URL
 RUN npm run build
 
 # 1.29+ (Alpine 3.23): nowszy openssl/brotli niż 1.27. apk upgrade domyka HIGH/CRITICAL.
-FROM nginxinc/nginx-unprivileged:1.29-alpine
+FROM nginxinc/nginx-unprivileged:1.31-alpine
 USER root
 RUN apk update && apk upgrade --no-cache \
  && mkdir -p /var/log/nginx/fail2ban \
