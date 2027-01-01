@@ -29,7 +29,7 @@
     "svg-captcha": "^1.4.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.0"
+    "nodemon": "^3.1.15"
   },
   "overrides": {
     "brace-expansion": "^5.0.12",
